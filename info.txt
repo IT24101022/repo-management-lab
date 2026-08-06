@@ -1,0 +1,2 @@
+This repository is created for learning Git and GitHub.
+It contains Git operations such as commit, branch, merge and push.
